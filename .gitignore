@@ -210,3 +210,6 @@ __marimo__/
 worker/
 node_modules/
 .wrangler/
+
+# Wrangler local development variables (.dev.vars and .dev.vars.<environment>)
+.dev.vars*
